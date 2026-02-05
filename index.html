@@ -39,7 +39,7 @@
         .container {
             background: white;
             border-radius: 2vh;
-            padding: 3vh 4vw;
+            padding: 3vh 4vw 8vh 4vw;
             max-width: 500px;
             width: 100%;
             box-shadow: 0 2vh 6vh rgba(238, 0, 0, 0.3);
@@ -105,6 +105,10 @@
             transform: translateY(0);
         }
 
+        button:focus {
+            outline: none;
+        }
+
         button.secondary {
             background: linear-gradient(135deg, #666 0%, #444 100%);
         }
@@ -125,11 +129,11 @@
             background: linear-gradient(135deg, #fef9e7 0%, #fcf3cf 100%);
             border: 3px solid #ee0000;
             border-radius: 1.5vh;
-            padding: 3vh 4vw;
-            height: 50vh;
+            padding: 2vh 4vw;
+            height: 45vh;
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
+            justify-content: flex-start;
             box-shadow: 0 1vh 3vh rgba(0, 0, 0, 0.2);
         }
 
@@ -138,29 +142,30 @@
             font-weight: 800;
             color: #ee0000;
             text-align: center;
-            margin-bottom: 2vh;
+            margin-bottom: 1.5vh;
             line-height: 1.2;
         }
 
         .card-description {
             font-size: clamp(13px, 2vh, 16px);
             color: #333;
-            line-height: 1.5;
+            line-height: 1.4;
             text-align: center;
             flex-grow: 1;
             display: flex;
             align-items: center;
             justify-content: center;
             overflow-y: auto;
-            padding: 1vh 0;
+            padding: 0;
+            margin-bottom: 1vh;
         }
 
         .card-points {
-            font-size: clamp(32px, 6vh, 48px);
+            font-size: clamp(32px, 5vh, 40px);
             font-weight: 800;
             color: #ee0000;
             text-align: center;
-            margin-top: 1.5vh;
+            margin-top: 0;
         }
 
         .card-category {
@@ -169,7 +174,7 @@
             text-align: center;
             text-transform: uppercase;
             letter-spacing: 1px;
-            margin-bottom: 1vh;
+            margin-bottom: 0.8vh;
         }
 
         .button-row {
@@ -355,7 +360,7 @@
             background: linear-gradient(135deg, #ee0000 0%, #c00000 100%);
             border-radius: 1.5vh;
             padding: 4vh 4vw;
-            height: 50vh;
+            height: 45vh;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -402,15 +407,16 @@
 
         .photo-credit {
             position: fixed;
-            bottom: 1vh;
-            right: 1vh;
-            font-size: clamp(9px, 1.4vh, 11px);
+            bottom: 0.5vh;
+            right: 0.5vh;
+            font-size: clamp(8px, 1.2vh, 10px);
             color: rgba(0, 0, 0, 0.4);
-            background: rgba(255, 255, 255, 0.7);
-            padding: 0.5vh 1vw;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 0.4vh 1vw;
             border-radius: 0.5vh;
             backdrop-filter: blur(5px);
             z-index: 100;
+            line-height: 1.3;
         }
 
         .photo-credit a {
@@ -713,11 +719,17 @@
         }
 
         function skipCard() {
+            // Remove focus to reset button appearance
+            document.activeElement.blur();
+            
             skippedCards.push(currentCard);
             showNextCard();
         }
 
         function correctCard() {
+            // Remove focus to reset button appearance
+            document.activeElement.blur();
+            
             teams[currentTeamIndex].score += currentCard.points;
             teams[currentTeamIndex].roundScores[currentRound - 1] += currentCard.points;
             showNextCard();
