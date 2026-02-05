@@ -1,0 +1,562 @@
+{
+  "cards": [
+    {
+      "word": "The Dragon Playground",
+      "description": "Iconic red and yellow mosaic-tiled playground in Toa Payoh built in 1979, featuring a giant dragon structure that children can climb through.",
+      "points": 3,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Bukit Brown Cemetery",
+      "description": "Historic Chinese cemetery dating to 1922, known for ornate tombstones and being one of the largest outside China before road construction.",
+      "points": 4,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Haw Par Villa",
+      "description": "Theme park built in 1937 featuring over 1,000 statues depicting Chinese mythology, folklore, and the gruesome Ten Courts of Hell.",
+      "points": 3,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Reflections at Bukit Chandu",
+      "description": "World War II museum commemorating the Battle of Pasir Panjang where Malay Regiment soldiers defended against Japanese forces in 1942.",
+      "points": 4,
+      "category": "Landmarks"
+    },
+    {
+      "word": "The Southern Ridges",
+      "description": "10-kilometer trail connecting parks through elevated walkways including Henderson Waves, Singapore's highest pedestrian bridge at 36 meters.",
+      "points": 2,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Changi Jurassic Mile",
+      "description": "1-kilometer stretch near Changi Airport featuring life-sized dinosaur installations, opened in 2020 as Southeast Asia's first dinosaur-themed trail.",
+      "points": 3,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Keramat Bukit Kasita",
+      "description": "Sacred Malay shrine on a hill in Sembawang believed to house the spirit of a warrior, visited by devotees seeking blessings.",
+      "points": 4,
+      "category": "Landmarks"
+    },
+    {
+      "word": "The Intan",
+      "description": "Private Peranakan home museum in Joo Chiat showcasing a couple's personal collection of rare Nyonya artifacts and antiques from the 1920s-1950s.",
+      "points": 4,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Chek Jawa Wetlands",
+      "description": "Unique coastal ecosystem in Pulau Ubin featuring six habitats including mangroves, coral rubble, and seagrass lagoons in one location.",
+      "points": 3,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Labrador Secret Tunnels",
+      "description": "Former World War II underground ammunition storage bunkers built by British forces, now accessible as part of Labrador Nature Reserve.",
+      "points": 3,
+      "category": "Landmarks"
+    },
+    {
+      "word": "Ondeh Ondeh",
+      "description": "Pandan-flavored glutinous rice balls coated with shredded coconut, filled with melted gula melaka that bursts when bitten.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Otah",
+      "description": "Spiced fish paste mixed with coconut milk and chili, wrapped in banana leaves and grilled or steamed until fragrant.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Kueh Lapis",
+      "description": "Multi-layered steamed cake made with coconut milk, requiring each colorful layer to be steamed separately before adding the next.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Soon Kueh",
+      "description": "Translucent dumpling with chewy tapioca skin filled with julienned turnip, dried shrimp, and mushrooms, served with sweet sauce and chili.",
+      "points": 3,
+      "category": "Food"
+    },
+    {
+      "word": "Pig Organ Soup",
+      "description": "Hearty soup containing pig's heart, liver, intestines, and stomach in a peppery broth, often served with rice or porridge.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Thunder Tea Rice",
+      "description": "Hakka dish featuring rice topped with vegetables, peanuts, and anchovies, eaten with pounded tea leaves creating a thick green soup.",
+      "points": 3,
+      "category": "Food"
+    },
+    {
+      "word": "Chwee Kueh",
+      "description": "Steamed rice cakes topped with preserved radish, served as a breakfast item with a savory-sweet flavor profile.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Pulut Hitam",
+      "description": "Black glutinous rice porridge cooked with pandan and sugar until thick, served warm with coconut milk drizzled on top.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Mee Rebus",
+      "description": "Yellow noodles in a thick sweet potato-based gravy, garnished with tau pok, hard-boiled egg, green chilies, and lime.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Kueh Pie Tee",
+      "description": "Thin crispy pastry shells filled with turnip, shredded cucumber, dried shrimp, and egg, topped with sweet chili sauce.",
+      "points": 3,
+      "category": "Food"
+    },
+    {
+      "word": "Lor Mee",
+      "description": "Flat yellow noodles in thick starchy gravy made from eggs and cornstarch, served with braised pork, fish, and fried wonton.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Ngoh Hiang",
+      "description": "Five-spice seasoned pork and prawn rolls wrapped in beancurd skin, deep-fried until crispy and served with sweet sauce.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "Kueh Salat",
+      "description": "Two-layer Nyonya dessert with glutinous rice cooked in coconut milk as the base, topped with rich pandan custard.",
+      "points": 2,
+      "category": "Food"
+    },
+    {
+      "word": "You Tiao",
+      "description": "Golden-brown fried dough sticks, crispy on the outside and fluffy inside, traditionally eaten with soy milk or rice porridge.",
+      "points": 1,
+      "category": "Food"
+    },
+    {
+      "word": "Ownself check ownself",
+      "description": "Phrase from 2015 when PM Lee said PAP MPs would check their own government, becoming a meme about lack of accountability.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Yishun",
+      "description": "Northern town notorious for bizarre incidents reported in the news, spawning memes about it being Singapore's most chaotic neighborhood.",
+      "points": 1,
+      "category": "Memes"
+    },
+    {
+      "word": "Siao Liao",
+      "description": "Viral hawker center uncle caught on video screaming this phrase repeatedly after an argument, becoming an internet sensation in 2019.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Mee Siam Mai Hum",
+      "description": "2006 gaffe when PM Lee mentioned this non-existent dish while trying to relate to hawker culture during National Day Rally.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "Jiak Sai",
+      "description": "Vulgar Hokkien phrase meaning eat feces, famously used in Calvin Cheng's leaked WhatsApp message during a political dispute.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "The raining it drop drop drop like grape",
+      "description": "Broken English phrase from viral 2013 YouTube video of elderly uncle complaining about rainy weather at Lau Pa Sat.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "Pofma",
+      "description": "Protection from Online Falsehoods and Manipulation Act, often memed when government issues correction notices to posts deemed false.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Lee Hsien Loong interviewing himself",
+      "description": "Viral 2021 video where PM appeared in split-screen asking himself questions about COVID-19 policies, sparking numerous parodies.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "East Coast Plan",
+      "description": "HSK's rambling 2020 speech where he kept repeating this phrase without explaining it, becoming a meme about unclear messaging.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Tenderly",
+      "description": "Brand of toilet paper that spawned jokes about wiping tenderly, featuring a baby on packaging associated with gentle bathroom moments.",
+      "points": 1,
+      "category": "Memes"
+    },
+    {
+      "word": "Stomp",
+      "description": "Citizen journalism website known for trivial complaints and videos of public disputes, often mocked for petty content.",
+      "points": 1,
+      "category": "Memes"
+    },
+    {
+      "word": "O$P$",
+      "description": "Opposition party abbreviation mocked for censoring their name on social media, leading to confusion and ridicule online.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "Turbo Prata",
+      "description": "Viral video of prata chef expertly flipping and spinning dough at incredible speed, garnering millions of views in 2019.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Nee Soon South grassroots adviser",
+      "description": "Controversy when PAP appointed a losing candidate as grassroots adviser instead of elected WP MP, sparking debates about fairness.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "Lee Kuan Yew shedding tears in 1965",
+      "description": "Historic moment when Singapore's first PM cried on TV during separation from Malaysia, now iconic image of Singapore's independence.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Anton Casey",
+      "description": "British banker who mocked public transport users in 2014 Facebook posts, faced massive backlash and lost his job before leaving Singapore.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "Amos Yee",
+      "description": "Teenage blogger who posted controversial videos criticizing LKY and government in 2015, later jailed and sought asylum in America.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Raeesah Khan lying in Parliament",
+      "description": "WP MP who admitted to lying about accompanying sexual assault victim to police station, resigned in 2021 after controversy.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "The Preetipls Brownface ad",
+      "description": "2019 e-payment rap video criticizing Chinese privilege featuring Subhas Nair in brownface, leading to police investigation and controversy.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "DPM Heng fainting during Cabinet meeting",
+      "description": "2016 incident when Heng Swee Keat collapsed during meeting and suffered a stroke, recovering to become Deputy Prime Minister.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "Sim Wong Hoo throwing chairs",
+      "description": "Creative founder known for dramatic 2012 AGM where he hurled chairs in frustration over company's direction and shareholder questions.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "Woffles Wu",
+      "description": "Celebrity plastic surgeon convicted in 2012 for getting employee to take demerit points for his speeding violations over 27 years.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Karl Liew Straits Times taxi driver interview",
+      "description": "Viral 2021 interview where tattooed tycoon criticized office workers for being soft, sparking debates about toxic work culture.",
+      "points": 3,
+      "category": "Memes"
+    },
+    {
+      "word": "MRT train on Bishan tracks",
+      "description": "2017 viral photo of train carriage left on tracks after collision, becoming symbol of SMRT maintenance failures and inefficiency.",
+      "points": 2,
+      "category": "Memes"
+    },
+    {
+      "word": "Pritam Singh",
+      "description": "Workers' Party secretary-general and Leader of Opposition, first person to hold this title since 2020 after WP won 10 seats.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Tharman Shanmugaratnam",
+      "description": "Current president elected in 2023 with record 70% vote, former DPM and finance minister known for progressive economic policies.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Joseph Schooling",
+      "description": "Olympic gold medalist who beat Michael Phelps in 100m butterfly at 2016 Rio Olympics, Singapore's first and only gold medal.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Nathan Hartono",
+      "description": "Singer-songwriter who finished second in Sing! China 2016, known for soulful voice and representing Singapore on international stage.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "JJ Lin",
+      "description": "Mandopop singer-songwriter with over 80 awards, known for hits like江南and被风吹过的夏天, one of Asia's most successful artists.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Stefanie Sun",
+      "description": "Mandopop queen who dominated early 2000s with albums like 天黑黑 and Yanzi, sold millions across Asia during peak career.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Dick Lee",
+      "description": "Pop icon composer behind National Day classics like Home, Stand Up for Singapore, and We Are Singapore spanning decades.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Kumar",
+      "description": "Drag queen comedian performing as Indian auntie character for over 30 years, known for political satire and adult comedy shows.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Fandi Ahmad",
+      "description": "Football legend who played for Ajax and captained Lions to multiple Malaysia Cup wins, now national team coach developing local talent.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Hossan Leong",
+      "description": "Actor and comedian known for musical parodies, hosting The Noose, and playing multiple characters in satirical comedy sketches.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Sylvia Ratonel",
+      "description": "MediaCorp actress famous for playing the iconic Dolly in Under One Roof sitcom during the 1990s alongside Moses Lim.",
+      "points": 3,
+      "category": "People"
+    },
+    {
+      "word": "Zoe Tay",
+      "description": "Veteran MediaCorp actress crowned Ah Jie since 1990s, starred in countless dramas and remains one of Singapore's highest-paid actresses.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Gurmit Singh",
+      "description": "Actor best known as Phua Chu Kang, the contractor character in yellow boots who became cultural icon in late 1990s sitcom.",
+      "points": 1,
+      "category": "People"
+    },
+    {
+      "word": "Benjamin Kheng",
+      "description": "Singer from The Sam Willows turned actor, known for Gen Z appeal and roles in horror films like The Maid and 23:59.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Taufik Batisah",
+      "description": "Singapore Idol 2004 winner who beat Sylvester Sim in finals, released multiple albums though career later plateaued.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Annette Lee",
+      "description": "Veteran actress who starred as main character in popular 1980s-90s dramas, known for playing strong-willed women roles.",
+      "points": 3,
+      "category": "People"
+    },
+    {
+      "word": "Pierre Png",
+      "description": "Actor who won Best Actor multiple times and starred in international productions, married to actress Andrea De Cruz.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Irene Ang",
+      "description": "Comedienne famous for playing Liang Popo in Phua Chu Kang Show, hosted kids shows and performed in comedy sketches.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Michelle Chong",
+      "description": "Actress-director known for creating Barbarella character, directed films like Already Famous and 3 Peas in a Pod.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "Quan Yifeng",
+      "description": "Host and actress famous for variety shows in the 2000s, known for bubbly personality and versatility across genres.",
+      "points": 2,
+      "category": "People"
+    },
+    {
+      "word": "CPF",
+      "description": "Central Provident Fund, mandatory savings scheme where employers and employees contribute to retirement, healthcare, and housing accounts.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "HDB",
+      "description": "Housing and Development Board, statutory board that builds and manages over 80% of Singapore's public housing flats.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "ERP",
+      "description": "Electronic Road Pricing, congestion charging system using gantries and in-vehicle units to manage traffic during peak hours.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "COE",
+      "description": "Certificate of Entitlement, bidding system required to own a vehicle in Singapore for 10 years, costing tens of thousands.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "NS",
+      "description": "National Service, compulsory military conscription for male citizens and PRs, lasting two years with annual reservist obligations after.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "PSLE",
+      "description": "Primary School Leaving Examination, high-stakes national exam taken by 12-year-olds determining secondary school placement.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "BTO",
+      "description": "Build-To-Order, HDB scheme where flats are built only after enough buyers book them, requiring 3-5 years waiting time.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "SAF",
+      "description": "Singapore Armed Forces, the military consisting of Army, Navy, and Air Force where men serve National Service and reservist.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "MOE",
+      "description": "Ministry of Education, government body overseeing schools, curriculum, and education policies from kindergarten through university level.",
+      "points": 1,
+      "category": "Acronyms"
+    },
+    {
+      "word": "GRC",
+      "description": "Group Representation Constituency, electoral division where teams of 4-6 candidates run together, ensuring minority representation in Parliament.",
+      "points": 2,
+      "category": "Acronyms"
+    },
+    {
+      "word": "Thaipusam",
+      "description": "Hindu festival where devotees carry kavadis with metal hooks piercing their skin, walking from Tank Road to Perumal Temple.",
+      "points": 2,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Hungry Ghost Festival",
+      "description": "Seventh lunar month when Chinese believe spirits roam earth, marked by burning offerings, getai performances, and food left out.",
+      "points": 1,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Hari Raya Puasa",
+      "description": "Muslim celebration marking end of Ramadan fasting month, families wear new clothes, visit relatives, and give green packets.",
+      "points": 1,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Deepavali",
+      "description": "Hindu festival of lights celebrating good over evil, Little India lit up with decorations, families perform prayers and share sweets.",
+      "points": 1,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Vesak Day",
+      "description": "Buddhist holiday commemorating Buddha's birth, enlightenment, and death, temples offer free vegetarian food and release caged birds.",
+      "points": 2,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Chingay Parade",
+      "description": "Annual street parade held after Chinese New Year featuring multicultural performances, giant floats, stilt walkers, and fire displays.",
+      "points": 2,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "National Day Parade",
+      "description": "August 9th celebration featuring military displays, mass performances, fireworks at Marina Bay, and singing of national songs.",
+      "points": 1,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Getai",
+      "description": "Live street performances during Hungry Ghost Festival, featuring Hokkien opera, singers, and comedy to entertain wandering spirits.",
+      "points": 2,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Yu Sheng",
+      "description": "Raw fish salad tossed during Chinese New Year while shouting auspicious phrases, higher toss believed to bring greater prosperity.",
+      "points": 1,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Dragon Boat Festival",
+      "description": "Fifth lunar month celebration commemorating poet Qu Yuan's death, racing colorful boats and eating bak zhang rice dumplings.",
+      "points": 2,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Mid-Autumn Festival",
+      "description": "Eighth lunar month celebration with lantern walks, mooncakes, and children carrying battery-powered lanterns in parks at night.",
+      "points": 1,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Qing Ming Festival",
+      "description": "Tomb Sweeping Day when Chinese families visit ancestral graves to clean tombstones, burn incense, and offer food to deceased.",
+      "points": 2,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Pongal",
+      "description": "Tamil harvest festival where rice is boiled in new pots until it overflows, symbolizing abundance and prosperity for new year.",
+      "points": 3,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Hari Raya Haji",
+      "description": "Muslim festival commemorating Abraham's willingness to sacrifice his son, marked by korban prayers and meat distribution to poor.",
+      "points": 2,
+      "category": "Holidays & Culture"
+    },
+    {
+      "word": "Nine Emperor Gods Festival",
+      "description": "Taoist celebration where devotees dressed in white observe vegetarian diet for nine days and walk across burning coals.",
+      "points": 3,
+      "category": "Holidays & Culture"
+    }
+  ]
+}

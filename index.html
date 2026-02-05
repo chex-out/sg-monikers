@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singapore Monikers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-image: url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.85);
+            z-index: -1;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(238, 0, 0, 0.3);
+            min-height: 600px;
+        }
+
+        h1 {
+            color: #ee0000;
+            margin-bottom: 10px;
+            font-size: 32px;
+            text-align: center;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .screen {
+            display: none;
+        }
+
+        .screen.active {
+            display: block;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #ee0000;
+        }
+
+        button {
+            background: linear-gradient(135deg, #ee0000 0%, #c00000 100%);
+            color: white;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(238, 0, 0, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button.secondary {
+            background: linear-gradient(135deg, #666 0%, #444 100%);
+        }
+
+        .label {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            display: block;
+            font-size: 14px;
+        }
+
+        .team-input {
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #fef9e7 0%, #fcf3cf 100%);
+            border: 3px solid #ee0000;
+            border-radius: 15px;
+            padding: 30px;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-word {
+            font-size: 28px;
+            font-weight: 800;
+            color: #ee0000;
+            text-align: center;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .card-description {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.6;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-points {
+            font-size: 48px;
+            font-weight: 800;
+            color: #ee0000;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .card-category {
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .button-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skip-btn {
+            background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+        }
+
+        .correct-btn {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+        }
+
+        .timer {
+            font-size: 48px;
+            font-weight: 800;
+            color: #ee0000;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .timer.warning {
+            color: #e67e22;
+            animation: pulse 0.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .scoreboard {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .score-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px;
+            margin-bottom: 8px;
+            background: white;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+
+        .score-item.leading {
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+            border-left: 4px solid #f39c12;
+        }
+
+        .round-info {
+            background: linear-gradient(135deg, #ee0000 0%, #c00000 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .round-info h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .round-info p {
+            font-size: 14px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .status-message {
+            text-align: center;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+
+        .success {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .times-up {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(238, 0, 0, 0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            animation: flash 0.3s ease-in-out 3;
+        }
+
+        @keyframes flash {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .times-up h1 {
+            color: white;
+            font-size: 72px;
+            text-align: center;
+            text-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .winner-display {
+            background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .winner-display h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .winner-display .score {
+            font-size: 48px;
+            font-weight: 800;
+        }
+
+        .deck-size-option {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .deck-size-option button {
+            flex: 1;
+            background: white;
+            color: #666;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s ease;
+        }
+
+        .deck-size-option button:hover {
+            border-color: #ee0000;
+            color: #ee0000;
+        }
+
+        .deck-size-option button.active {
+            background: linear-gradient(135deg, #ee0000 0%, #c00000 100%);
+            color: white;
+            border: 2px solid #c00000;
+            box-shadow: 0 0 0 3px rgba(238, 0, 0, 0.2);
+            transform: scale(1.02);
+        }
+
+        .help-text {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .hidden-card {
+            background: linear-gradient(135deg, #ee0000 0%, #c00000 100%);
+            border-radius: 15px;
+            padding: 40px;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            color: white;
+            text-align: center;
+        }
+
+        .hidden-card h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .hidden-card p {
+            font-size: 16px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .start-btn {
+            background: white;
+            color: #ee0000;
+            font-weight: 800;
+            font-size: 18px;
+            padding: 18px 40px;
+            border-radius: 50px;
+            width: auto;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .start-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .cards-remaining {
+            text-align: center;
+            color: #666;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .photo-credit {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            font-size: 11px;
+            color: rgba(0, 0, 0, 0.4);
+            background: rgba(255, 255, 255, 0.7);
+            padding: 5px 10px;
+            border-radius: 5px;
+            backdrop-filter: blur(5px);
+            z-index: 100;
+        }
+
+        .photo-credit a {
+            color: rgba(0, 0, 0, 0.5);
+            text-decoration: none;
+        }
+
+        .photo-credit a:hover {
+            color: rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🇸🇬 SG MONIKERS</h1>
+        <div class="subtitle">The Singapore Card Game</div>
+
+        <!-- Setup Screen -->
+        <div id="setupScreen" class="screen active">
+            <div class="status-message info">
+                Set up your game to get started
+            </div>
+
+            <div id="teamNamesContainer">
+                <div class="team-input">
+                    <div class="label">Team 1 Name</div>
+                    <input type="text" id="team1Name" placeholder="Team 1" value="Team 1">
+                </div>
+                <div class="team-input">
+                    <div class="label">Team 2 Name</div>
+                    <input type="text" id="team2Name" placeholder="Team 2" value="Team 2">
+                </div>
+            </div>
+
+            <div class="label">How many cards?</div>
+            <div class="deck-size-option">
+                <button type="button" id="playerMethodBtn" class="active" onclick="selectDeckMethod('players')">By Players</button>
+                <button type="button" id="manualMethodBtn" onclick="selectDeckMethod('manual')">Manual</button>
+            </div>
+
+            <div id="playersDeckInput">
+                <div class="help-text">5 cards per player recommended</div>
+                <input type="number" id="numPlayersInput" placeholder="Number of players" min="2" max="50">
+            </div>
+
+            <div id="manualDeckInput" style="display: none;">
+                <div class="help-text">Choose how many cards to play with</div>
+                <input type="number" id="numCardsInput" placeholder="Number of cards" min="10" max="150">
+            </div>
+
+            <button onclick="startGame()">Start Game</button>
+        </div>
+
+        <!-- Round Intro Screen -->
+        <div id="roundIntroScreen" class="screen">
+            <div class="round-info">
+                <h2 id="roundTitle">Round 1</h2>
+                <p id="roundRules">Describe the word using any words or sounds</p>
+            </div>
+
+            <div class="scoreboard" id="roundScoreboard"></div>
+
+            <button onclick="startRound()">Begin Round</button>
+        </div>
+
+        <!-- Turn Start Screen -->
+        <div id="turnStartScreen" class="screen">
+            <div class="hidden-card">
+                <h2 id="currentTeamName">Team 1</h2>
+                <p>Get ready! When you press start, you'll have 60 seconds to guess as many cards as possible.</p>
+                <button class="start-btn" onclick="revealFirstCard()">START</button>
+            </div>
+        </div>
+
+        <!-- Gameplay Screen -->
+        <div id="gameplayScreen" class="screen">
+            <div class="cards-remaining" id="cardsRemaining"></div>
+            <div class="timer" id="timer">60</div>
+
+            <div class="card">
+                <div class="card-category" id="cardCategory"></div>
+                <div class="card-word" id="cardWord"></div>
+                <div class="card-description" id="cardDescription"></div>
+                <div class="card-points" id="cardPoints"></div>
+            </div>
+
+            <div class="button-row">
+                <button class="skip-btn" onclick="skipCard()">SKIP</button>
+                <button class="correct-btn" onclick="correctCard()">CORRECT</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="resultsScreen" class="screen">
+            <div class="winner-display">
+                <h2>🏆 Winner!</h2>
+                <div id="winnerName" style="font-size: 32px; margin: 15px 0;"></div>
+                <div class="score" id="winnerScore"></div>
+            </div>
+
+            <div class="scoreboard" id="finalScoreboard"></div>
+
+            <button onclick="resetGame()">New Game</button>
+        </div>
+    </div>
+
+    <div class="photo-credit">
+        Photo by <a href="https://unsplash.com/@danist07?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash" target="_blank">Danist Soh</a> on <a href="https://unsplash.com/photos/red-and-white-concrete-building-tNIEbYktqQI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash" target="_blank">Unsplash</a>
+    </div>
+
+    <script>
+        let allCards = [];
+        let deck = [];
+        let teams = [];
+        let currentRound = 1;
+        let currentTeamIndex = 0;
+        let timer = null;
+        let timeRemaining = 60;
+        let currentCard = null;
+        let skippedCards = [];
+        let roundScores = []; // Track scores per round per team
+
+        const CARD_JSON_URL = 'sg-monikers-cards.json'; // Update this to your GitHub raw URL
+        const ROUND_RULES = [
+            "Describe the word using any words or sounds you want",
+            "You can only say ONE WORD as your clue",
+            "Act it out! No words or sounds allowed (charades only)"
+        ];
+
+        // Load cards from JSON
+        async function loadCards() {
+            try {
+                const response = await fetch(CARD_JSON_URL);
+                const data = await response.json();
+                allCards = data.cards;
+            } catch (error) {
+                console.error('Error loading cards:', error);
+                alert('Error loading card database. Please check the JSON file URL.');
+            }
+        }
+
+        // Initialize
+        window.addEventListener('DOMContentLoaded', async () => {
+            await loadCards();
+        });
+
+        function selectDeckMethod(method) {
+            document.getElementById('playerMethodBtn').classList.remove('active');
+            document.getElementById('manualMethodBtn').classList.remove('active');
+
+            if (method === 'players') {
+                document.getElementById('playerMethodBtn').classList.add('active');
+                document.getElementById('playersDeckInput').style.display = 'block';
+                document.getElementById('manualDeckInput').style.display = 'none';
+            } else {
+                document.getElementById('manualMethodBtn').classList.add('active');
+                document.getElementById('playersDeckInput').style.display = 'none';
+                document.getElementById('manualDeckInput').style.display = 'block';
+            }
+        }
+
+        function startGame() {
+            // Get team names (always 2 teams)
+            teams = [];
+            for (let i = 1; i <= 2; i++) {
+                const name = document.getElementById(`team${i}Name`).value.trim() || `Team ${i}`;
+                teams.push({
+                    name: name,
+                    score: 0,
+                    roundScores: [0, 0, 0]
+                });
+            }
+
+            // Get deck size
+            let deckSize;
+            if (document.getElementById('playerMethodBtn').classList.contains('active')) {
+                const numPlayers = parseInt(document.getElementById('numPlayersInput').value);
+                if (!numPlayers || numPlayers < 2) {
+                    alert('Please enter number of players (minimum 2)');
+                    return;
+                }
+                deckSize = numPlayers * 5;
+            } else {
+                deckSize = parseInt(document.getElementById('numCardsInput').value);
+                if (!deckSize || deckSize < 10) {
+                    alert('Please enter number of cards (minimum 10)');
+                    return;
+                }
+            }
+
+            if (deckSize > allCards.length) {
+                alert(`Only ${allCards.length} cards available. Using all cards.`);
+                deckSize = allCards.length;
+            }
+
+            // Create deck
+            const shuffled = [...allCards].sort(() => Math.random() - 0.5);
+            deck = shuffled.slice(0, deckSize);
+
+            // Initialize game
+            currentRound = 1;
+            currentTeamIndex = 0;
+            showRoundIntro();
+        }
+
+        function showRoundIntro() {
+            document.getElementById('roundTitle').textContent = `Round ${currentRound}`;
+            document.getElementById('roundRules').textContent = ROUND_RULES[currentRound - 1];
+
+            const scoreboard = document.getElementById('roundScoreboard');
+            scoreboard.innerHTML = '';
+
+            const sortedTeams = [...teams].sort((a, b) => b.score - a.score);
+            const maxScore = sortedTeams[0].score;
+
+            teams.forEach(team => {
+                const div = document.createElement('div');
+                div.className = 'score-item' + (team.score === maxScore && maxScore > 0 ? ' leading' : '');
+                div.innerHTML = `
+                    <span>${team.name}</span>
+                    <span>${team.score} pts</span>
+                `;
+                scoreboard.appendChild(div);
+            });
+
+            showScreen('roundIntroScreen');
+        }
+
+        function startRound() {
+            skippedCards = [];
+            currentTeamIndex = 0;
+            showTurnStart();
+        }
+
+        function showTurnStart() {
+            document.getElementById('currentTeamName').textContent = teams[currentTeamIndex].name;
+            showScreen('turnStartScreen');
+        }
+
+        function revealFirstCard() {
+            timeRemaining = 60;
+            updateTimer();
+            showNextCard();
+            showScreen('gameplayScreen');
+            startTimer();
+        }
+
+        function showNextCard() {
+            // Check if round is over
+            if (deck.length === 0 && skippedCards.length === 0) {
+                endRound();
+                return;
+            }
+
+            // Get next card
+            if (deck.length === 0) {
+                deck = [...skippedCards];
+                skippedCards = [];
+            }
+
+            currentCard = deck.pop();
+            
+            document.getElementById('cardCategory').textContent = currentCard.category;
+            document.getElementById('cardWord').textContent = currentCard.word;
+            document.getElementById('cardDescription').textContent = currentCard.description;
+            document.getElementById('cardPoints').textContent = currentCard.points;
+            
+            updateCardsRemaining();
+        }
+
+        function updateCardsRemaining() {
+            const total = deck.length + skippedCards.length;
+            document.getElementById('cardsRemaining').textContent = `${total} card${total !== 1 ? 's' : ''} remaining`;
+        }
+
+        function startTimer() {
+            timer = setInterval(() => {
+                timeRemaining--;
+                updateTimer();
+
+                if (timeRemaining <= 10) {
+                    document.getElementById('timer').classList.add('warning');
+                }
+
+                if (timeRemaining <= 0) {
+                    endTurn();
+                }
+            }, 1000);
+        }
+
+        function updateTimer() {
+            document.getElementById('timer').textContent = timeRemaining;
+        }
+
+        function stopTimer() {
+            if (timer) {
+                clearInterval(timer);
+                timer = null;
+            }
+        }
+
+        function skipCard() {
+            skippedCards.push(currentCard);
+            showNextCard();
+        }
+
+        function correctCard() {
+            teams[currentTeamIndex].score += currentCard.points;
+            teams[currentTeamIndex].roundScores[currentRound - 1] += currentCard.points;
+            showNextCard();
+        }
+
+        function endTurn() {
+            stopTimer();
+            
+            // Show TIME'S UP screen
+            const timesUpDiv = document.createElement('div');
+            timesUpDiv.className = 'times-up';
+            timesUpDiv.innerHTML = '<h1>TIME\'S UP!</h1>';
+            document.body.appendChild(timesUpDiv);
+
+            // Vibrate if supported
+            if (navigator.vibrate) {
+                navigator.vibrate([200, 100, 200, 100, 200]);
+            }
+
+            setTimeout(() => {
+                document.body.removeChild(timesUpDiv);
+                
+                // Move to next team
+                currentTeamIndex++;
+                if (currentTeamIndex >= teams.length) {
+                    currentTeamIndex = 0;
+                }
+
+                // Check if round is over
+                if (deck.length === 0 && skippedCards.length === 0) {
+                    endRound();
+                } else {
+                    showTurnStart();
+                }
+            }, 2000);
+        }
+
+        function endRound() {
+            if (currentRound < 3) {
+                currentRound++;
+                // Reset deck with all cards
+                deck = [...allCards].slice(0, teams.reduce((sum, t) => sum, 0) * 5 / teams.length);
+                deck.sort(() => Math.random() - 0.5);
+                showRoundIntro();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            const sortedTeams = [...teams].sort((a, b) => b.score - a.score);
+            const winner = sortedTeams[0];
+
+            document.getElementById('winnerName').textContent = winner.name;
+            document.getElementById('winnerScore').textContent = `${winner.score} points`;
+
+            const scoreboard = document.getElementById('finalScoreboard');
+            scoreboard.innerHTML = '';
+
+            sortedTeams.forEach((team, index) => {
+                const div = document.createElement('div');
+                div.className = 'score-item';
+                div.innerHTML = `
+                    <span>${index + 1}. ${team.name}</span>
+                    <span>${team.score} pts</span>
+                `;
+                scoreboard.appendChild(div);
+            });
+
+            showScreen('resultsScreen');
+        }
+
+        function resetGame() {
+            deck = [];
+            teams = [];
+            currentRound = 1;
+            currentTeamIndex = 0;
+            timeRemaining = 60;
+            currentCard = null;
+            skippedCards = [];
+            stopTimer();
+            showScreen('setupScreen');
+        }
+
+        function showScreen(screenId) {
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            document.getElementById(screenId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
